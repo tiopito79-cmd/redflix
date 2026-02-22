@@ -1,0 +1,128 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies and build outputs
+node_modules
+dist
+dist-ssr
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Local-only files
+*.local
+android/local.properties
+android/.gradle
+
+# Android signing artifacts
+*.jks
+*.keystore
+android/app/release-key.keystore
+
+# Editors and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Backups e duplicatas
+backup3damanha
+backup_recuperacao_
+.trae
+REDFLIX/
+App/
+ven (2)
+.venv
+
+# Projeto duplicado dentro de components/
+components/App.tsx
+components/android
+components/contexts
+components/hooks
+components/layouts
+components/pages
+components/services
+components/utils
+components/src
+components/public
+components/Player
+components/components
+components/.agent
+components/.github
+components/.env.example
+components/.gitignore
+components/.prettierignore
+components/.prettierrc
+components/capacitor.config.ts
+components/codex.yaml
+components/index.html
+components/index.tsx
+components/package-lock.json
+components/package.json
+components/postcss.config.js
+components/run-migration.js
+components/run-tv-emulator-tests.ps1
+components/scripts
+components/supabase
+components/supabase_schema.sql
+components/supabase_schema_update.sql
+components/tailwind.config.js
+components/tsconfig.json
+components/types.ts
+components/vinheta.mp4
+components/vite.config.ts
+components/AGENT_FLOW.md
+components/ANALISE_*.md
+components/AUDITORIA_360.md
+components/COMPARATIVO_JELLYFIN_WEB.md
+components/GO_CODEO_PROMPT.md
+components/IMPLEMENTATION_SUMMARY.md
+components/INSTRUCOES_BUILD.md
+components/PLANO_TVBOX_REPOSITORIOS.md
+components/PROJETO_AUDITORIA_CLIENTE.md
+components/README*.md
+components/*.webp
+components/*.png
+components/*.bat
+
+# Builds e binários
+*.apk
+android/build
+android/.gradle
+android/local.properties
+android/build_*.txt
+android/build_output*.txt
+public/assets
+supabase/.temp
+
+# Scripts temporários
+analise-arquivos.ps1
+restaurar-projeto.ps1
+fix_dedup.mjs
+parse_m3u_episodes.mjs
+temp_series.m3u
+
+# Arquivos grandes ou temporários
+vinhetaaaaa.mp4
+*.lnk
+*.zip
+quemesta
+autitoria
+appdesktop
+appmobile
+Nova pasta
+postericones
+platforms
